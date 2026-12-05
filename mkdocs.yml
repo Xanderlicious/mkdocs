@@ -5,7 +5,7 @@ nav:
   - Welcome: index.md
   - Overview: overview.md
   - Network: 
-    - Unifi Cloud Gateway Ultra: Unifi Cloud Gateway Ultra.md
+    - Unifi UDM Pro SE: Unifi UDM Pro SE.md
     - Unifi USW-Lite-16-PoE: Unifi USW-Lite-16-PoE.md
     - Unifi Access Points: Unifi Access Points.md
   - Servers & Devices:
@@ -68,6 +68,7 @@ nav:
     - Pi-hole Status: piholes.md
     - PADD: padd.md
   - Archive:
+    - Unifi Cloud Gateway Ultra: Unifi Cloud Gateway Ultra.md
     - USG: USG.md
     - Duplicati: duplicati.md
     - Glances: glances.md

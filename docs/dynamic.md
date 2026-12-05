@@ -486,7 +486,7 @@ http:
         passHostHeader: true
 ```
 
-### Unifi (UCG)
+### Unifi (UDM) { #unifi-ucg }
 
 ``` yaml
 http:

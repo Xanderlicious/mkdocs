@@ -571,7 +571,7 @@ Unpoller connects to the UniFi controller and periodically polls the API to expo
 
 **Devices scraped:**
 
-- UniFi Cloud Gateway Ultra (UCG)
+- UniFi Dream Machine Pro SE (UDM)
 - UniFi USW-Lite-16-PoE switch
 - UniFi 6 Pro and U6 Lite Access Points
 

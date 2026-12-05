@@ -1,5 +1,8 @@
 ![](images/CGU.png)
 
+!!!info
+    Retired - replaced by the [UDM Pro SE](Unifi%20UDM%20Pro%20SE.md)
+
 ### Unifi Cloud Gateway Ultra (CGU)
 
 As an interim measure, I have upgraded my USG to the new Unifi Cloud Gateway Ultra

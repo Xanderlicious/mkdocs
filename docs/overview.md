@@ -14,11 +14,11 @@ A high-level summary of my homelab — the hardware, networking, and services th
 
 ![cityfibre-logo](images/cityfibretransparent.png)
 
-Symmetrical gigabit FTTP provided by **Zen**, delivered over the **CityFibre** full fibre network.  The ONT connects directly to the WAN port of the Unifi Cloud Gateway Ultra with a PPPoE connection.
+Symmetrical gigabit FTTP provided by **Zen**, delivered over the **CityFibre** full fibre network.  The ONT connects directly to the WAN port of the Unifi UDM Pro SE with a PPPoE connection.
 
 ### Routing & Switching
 
-- [**Unifi Cloud Gateway Ultra**](https://docs.xmsystems.co.uk/Unifi%20Cloud%20Gateway%20Ultra/) — router, firewall, and built-in network controller.  Manages the entire `10.36.100.0/24` LAN subnet and handles port-forwarding for external-facing services.
+- [**Unifi UDM Pro SE**](https://docs.xmsystems.co.uk/Unifi%20UDM%20Pro%20SE/) — router, firewall, and built-in network controller.  Manages the entire `10.36.100.0/24` LAN subnet and handles port-forwarding for external-facing services.
 - [**Unifi USW-Lite-16-PoE**](https://docs.xmsystems.co.uk/Unifi%20USW-Lite-16-PoE/) — 16-port PoE switch providing connectivity to all wired devices and powering the access points.
 
 ### Wi-Fi
@@ -104,7 +104,7 @@ Key applications include:
 
 ## Future Plans
 
-- Upgrade from the UCG Ultra to a **UDM Pro** and a Unifi enterprise PoE switch — likely timed with a house move or extension
+- Add a Unifi enterprise PoE switch — likely timed with a house move or extension
 - Deploy additional hardware that is currently waiting in the wings
 
 I'll be documenting the whole thing on the [blog](https://blog.xmsystems.co.uk) as it happens.

@@ -10,7 +10,7 @@ With my configuration, I have setup 5 entrypoints.  2 for internal, 2 for extern
 ## External EntryPoints
 
 The external entrypoints are for my external services and have been setup on non-standard ports.  
-In order for this to work, I have had to create the neccessary port-forwarding rules within my Cloud Gateway Ultra.
+In order for this to work, I have had to create the neccessary port-forwarding rules within my UDM Pro SE.
 
 ## Internal EntryPoints
 

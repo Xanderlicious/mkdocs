@@ -11,9 +11,9 @@ This site documents my homelab: the hardware, networking, and self-hosted servic
 
     ---
 
-    Unifi UCG Ultra, PoE switch, access points, Pi-Hole DNS and WireGuard VPN
+    Unifi UDM Pro SE, PoE switch, access points, Pi-Hole DNS and WireGuard VPN
 
-    [:octicons-arrow-right-24: Explore](Unifi Cloud Gateway Ultra.md)
+    [:octicons-arrow-right-24: Explore](Unifi UDM Pro SE.md)
 
 -   :material-server:{ .lg .middle } **Servers & Devices**
 

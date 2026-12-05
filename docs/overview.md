@@ -19,7 +19,8 @@ Symmetrical gigabit FTTP provided by **Zen**, delivered over the **CityFibre** f
 ### Routing & Switching
 
 - [**Unifi UDM Pro SE**](https://docs.xmsystems.co.uk/Unifi%20UDM%20Pro%20SE/) — router, firewall, and built-in network controller.  Manages the entire `10.36.100.0/24` LAN subnet and handles port-forwarding for external-facing services.
-- [**Unifi USW-Lite-16-PoE**](https://docs.xmsystems.co.uk/Unifi%20USW-Lite-16-PoE/) — 16-port PoE switch providing connectivity to all wired devices and powering the access points.
+- [**Unifi USW-Lite-16-PoE**](https://docs.xmsystems.co.uk/Unifi%20USW-Lite-16-PoE/) — two 16-port PoE switches, one upstairs and one downstairs, providing wired connectivity and powering the access points.
+- [**Unifi US-48**](https://docs.xmsystems.co.uk/Unifi%20US-48/) — 48-port gigabit switch (non-PoE) with 2 x 10Gb SFP+ and 2 x 1Gb SFP ports.
 
 ### Wi-Fi
 

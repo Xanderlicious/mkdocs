@@ -1,5 +1,5 @@
 
-# Traefik Entrypoints
+# Traefik - Entrypoints
 
 ![Traefik entrypoints diagram](images/entrypoints.png)
 

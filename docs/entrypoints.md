@@ -1,11 +1,13 @@
 
-![](images/entrypoints.png)
+# Traefik Entrypoints
+
+![Traefik entrypoints diagram](images/entrypoints.png)
 
 EntryPoints are the network entry points into Traefik. They define the port which will receive the packets, and whether to listen for TCP or UDP.
 
-![](<images/traefik entrypoints.png>)
+![Traefik entrypoints diagram](<images/traefik entrypoints.png>)
 
-With my configuration, I have setup 5 entrypoints.  2 for internal, 2 for external and 1 for Prometheus metrics. 
+With my configuration, I have setup 5 entrypoints.  2 for internal, 2 for external and 1 for Prometheus metrics.
 
 ## External EntryPoints
 
@@ -20,7 +22,7 @@ I have created some local DNS records for the these internal subdomains to allow
 
 The local IP to specify here, would not be the IP Address of where the service is running, but the IP Address of where Traefik is running.
 
-![](<images/pihole dns.png>)
+![pihole-local-DNS-image](<images/pihole dns.png>)
 
 ### Defining EntryPoints
 
@@ -57,7 +59,6 @@ entryPoints:
   metrics:
     address: :8088
 ```
-
 
 ## Selecting an EntryPoint to use
 

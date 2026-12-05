@@ -6,8 +6,8 @@ nav:
   - Overview: overview.md
   - Network: 
     - Unifi UDM Pro SE: Unifi UDM Pro SE.md
-    - Unifi USW-Lite-16-PoE: Unifi USW-Lite-16-PoE.md
     - Unifi US-48: Unifi US-48.md
+    - Unifi USW-Lite-16-PoE: Unifi USW-Lite-16-PoE.md
     - Unifi Access Points: Unifi Access Points.md
   - Servers & Devices:
     - Titan: titan.md
